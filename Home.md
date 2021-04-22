@@ -72,3 +72,12 @@ Follow the steps below to check if the ROS is installed properly or not:
    roslaunch turtlebot3_gazebo turtlebot3_world.launch
    ```
 
+### Final Notes: 
+
+Do not forget to source ROS Noetic when you are running codes:
+   
+   ```
+   source /opt/ros/noetic/setup.bash
+   ```
+
+Note that ROS Noetic works only with python 3.
