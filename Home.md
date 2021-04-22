@@ -8,4 +8,10 @@ See and follow the instructions in the link below to install the ROS Noetic:
 
 http://wiki.ros.org/noetic/Installation/Ubuntu
 
+### Step 2: Install Catkin (Branch Noetic)
+
+1. Check if the CMake is installed or not:
+
+`cmake --version`
+
 [Next Page](google.com)
