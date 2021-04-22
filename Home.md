@@ -14,4 +14,8 @@ http://wiki.ros.org/noetic/Installation/Ubuntu
 
    `cmake --version`
 
+2. Check if the Python3 is installed or not:
+
+   `python3 --version`
+
 [Next Page](google.com)
