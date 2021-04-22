@@ -18,4 +18,8 @@ http://wiki.ros.org/noetic/Installation/Ubuntu
 
    `python3 --version`
 
+3. Install all other required dependencies:
+
+   `sudo apt get install python-catkin-pkg python-empy python-nose libgtest-dev`
+
 [Next Page](google.com)
