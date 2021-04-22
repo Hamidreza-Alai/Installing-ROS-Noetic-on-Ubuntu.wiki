@@ -20,6 +20,6 @@ http://wiki.ros.org/noetic/Installation/Ubuntu
 
 3. Install all other required dependencies:
 
-   `sudo apt get install python-catkin-pkg python-empy python-nose libgtest-dev`
+   `sudo apt get install python-catkin-pkg python-empy python-nose python-setuptools libgtest-dev build-essential`
 
 [Next Page](google.com)
