@@ -40,4 +40,9 @@ http://wiki.ros.org/noetic/Installation/Ubuntu
    sudo apt-get install ros-noetic-catkin
    ```
 
+### Step 3: Final Check:
+
+Follow the steps below to check if the ROS is installed properly or not:
+
+
 [Next Page](google.com)
