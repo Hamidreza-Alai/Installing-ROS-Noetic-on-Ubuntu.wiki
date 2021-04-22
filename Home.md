@@ -26,4 +26,8 @@ http://wiki.ros.org/noetic/Installation/Ubuntu
 
    `git clone https://github.com/ros/catkin.git`
 
+   or
+
+   `sudo apt-get install ros-noetic-catkin`
+
 [Next Page](google.com)
