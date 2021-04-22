@@ -44,5 +44,31 @@ http://wiki.ros.org/noetic/Installation/Ubuntu
 
 Follow the steps below to check if the ROS is installed properly or not:
 
+1. Check if ROS core works or not:
 
-[Next Page](google.com)
+   ```
+   roscore
+   ```
+   If it runs, press Ctrl+Shift+t to close the core.
+
+2. Install the turtlebot3 simulation:
+
+   ```
+   sudo apt-get install ros-noetic-turtlebot*
+   ```
+   
+   ```
+   source ~/.bashrc
+   ```
+3. Choose a turtlebot model:
+
+   ```
+   export TURTLEBOT3_MODEL=burger
+   ```
+
+4. Run the turtlebot simulation in Gazebo and check if everything works well:
+
+   ```
+   roslaunch turtlebot3_gazebo turtlebot3_world.launch
+   ```
+
