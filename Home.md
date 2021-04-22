@@ -12,7 +12,9 @@ http://wiki.ros.org/noetic/Installation/Ubuntu
 
 1. Check if the CMake is installed or not:
 
-   ```cmake --version```
+   ```
+cmake --version
+```
 
 2. Check if the Python3 is installed or not:
 
