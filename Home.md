@@ -22,4 +22,8 @@ http://wiki.ros.org/noetic/Installation/Ubuntu
 
    `sudo apt-get install python3-catkin-pkg python3-empy python3-nose python3-setuptools libgtest-dev build-essential`
 
+4. Install the Catkin (default branch which is now Noetic):
+
+   `git clone https://github.com/ros/catkin.git`
+
 [Next Page](google.com)
