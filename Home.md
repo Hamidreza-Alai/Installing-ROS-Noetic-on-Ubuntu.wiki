@@ -80,4 +80,9 @@ Do not forget to source ROS Noetic when you are running codes:
    source /opt/ros/noetic/setup.bash
    ```
 
+To automatically source the ROS for every terminal windows, use the following commands:
+   ```
+   echo "source /opt/ros/noetic/setup.bash" >> ~/.bashrc
+   ```
+
 Note that ROS Noetic works only with python 3.
