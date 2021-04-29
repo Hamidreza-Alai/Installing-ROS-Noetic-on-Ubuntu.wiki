@@ -86,11 +86,11 @@ To automatically source the ROS for every terminal windows, use the following co
    source ~/.bashrc
    ```
 
-or you can do the following steps:
+Or you can do the following steps:
    ```
    gedit ~/.bashrc
    ```
-write the following command at the end of the file that is opened:
+Write the following command at the end of the file that is opened:
    ```
    source /opt/ros/noetic/setup.bash
    ```
