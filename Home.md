@@ -96,3 +96,7 @@ Write the following command at the end of the file that is opened:
    ```
 
 Note that ROS Noetic works only with python 3.
+
+To create a catkin workspace, follow the steps mentioned in the following link:
+
+http://wiki.ros.org/catkin/Tutorials/create_a_workspace
